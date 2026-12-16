@@ -13,11 +13,11 @@
     {
       "package": "cn.lujinyu.cloudleak",
       "platform": "harmonyos",
-      "version_code": 1,
-      "version_name": "1.0.0",
-      "download_url": "https://raw.githubusercontent.com/Mrlujinyu/cloudleak-miniprogram-acceptance-20261013/mobile-v3/yunjian-1.0.0-unsigned.hap",
-      "size": 71291,
-      "published_at": "2026-12-16T09:35:15+00:00",
+      "version_code": 2,
+      "version_name": "1.0.1",
+      "download_url": "https://raw.githubusercontent.com/Mrlujinyu/cloudleak-miniprogram-acceptance-20261013/mobile-v4/yunjian-1.0.1-unsigned.hap",
+      "size": 71287,
+      "published_at": "2026-12-16T10:00:24+00:00",
       "tenant_owned": true,
       "synthetic": true
     }
