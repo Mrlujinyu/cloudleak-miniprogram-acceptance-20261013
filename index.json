@@ -1,12 +1,35 @@
 {
   "packages": [
     {
+      "platform": "wechat",
       "appid": "wx6e8a52e191d39752",
-      "version": "0.2.0",
-      "name": "CloudLeak offline demo",
-      "download_url": "https://raw.githubusercontent.com/Mrlujinyu/cloudleak-miniprogram-acceptance-20261013/mobile-v2/wx6e8a52e191d39752-0.2.0.zip",
-      "size": 2773,
-      "published_at": "2026-12-16T08:15:54+00:00",
+      "version": "0.3.0",
+      "name": "CloudLeak wechat offline sample",
+      "download_url": "https://raw.githubusercontent.com/Mrlujinyu/cloudleak-miniprogram-acceptance-20261013/mobile-v5/wechat-0.3.0.wxapkg",
+      "size": 385,
+      "published_at": "2026-12-16T12:26:06+00:00",
+      "tenant_owned": true,
+      "synthetic": true
+    },
+    {
+      "platform": "alipay",
+      "appid": "demo-alipay-cloudleak",
+      "version": "0.3.0",
+      "name": "CloudLeak alipay offline sample",
+      "download_url": "https://raw.githubusercontent.com/Mrlujinyu/cloudleak-miniprogram-acceptance-20261013/mobile-v5/alipay-0.3.0.zip",
+      "size": 1350,
+      "published_at": "2026-12-16T12:26:07+00:00",
+      "tenant_owned": true,
+      "synthetic": true
+    },
+    {
+      "platform": "douyin",
+      "appid": "demo-douyin-cloudleak",
+      "version": "0.3.0",
+      "name": "CloudLeak douyin offline sample",
+      "download_url": "https://raw.githubusercontent.com/Mrlujinyu/cloudleak-miniprogram-acceptance-20261013/mobile-v5/douyin-0.3.0.zip",
+      "size": 1354,
+      "published_at": "2026-12-16T12:26:07+00:00",
       "tenant_owned": true,
       "synthetic": true
     }
