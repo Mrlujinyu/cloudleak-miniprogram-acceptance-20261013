@@ -1,17 +1,14 @@
 {
   "packages": [
     {
-      "package": "cn.cloudleak.acceptance",
-      "version_code": 1,
-      "version_name": "1.0",
-      "download_url": "https://raw.githubusercontent.com/Mrlujinyu/cloudleak-miniprogram-acceptance-20261013/1f8ed902e716b7ca629c6a4cdd57165aef19ed76/cloudleak-acceptance-1.apk",
-      "size": 8672,
-      "sha256": "62c53afaae12d612d80e1bd00cca17c047a36dc5279ec59dc0930b9d4f0a38f4",
-      "published_at": "2026-10-16T09:33:17Z",
+      "package": "cn.cloudleak.acceptance.demo",
+      "version_code": 2,
+      "version_name": "2.0",
+      "download_url": "https://raw.githubusercontent.com/Mrlujinyu/cloudleak-miniprogram-acceptance-20261013/mobile-v2/cloudleak-demo-2.apk",
+      "size": 12812,
+      "published_at": "2026-12-16T08:15:54+00:00",
       "tenant_owned": true,
-      "controlled_sample": true,
-      "synthetic": true,
-      "demo_marker": "cloudleak-apk-acceptance-20261016"
+      "synthetic": true
     }
   ]
 }
